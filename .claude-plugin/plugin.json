@@ -1,0 +1,23 @@
+{
+  "name": "teacher-work-assistant",
+  "version": "0.2.0",
+  "description": "초등교사 업무 도우미: 학교 규정 질문에 공식 문서 근거(문서·쪽·기준연도)로만 답하고, 근거가 없으면 모른다고 답한다. 개인정보와 학교 시스템 데이터는 다루지 않는다.",
+  "author": {
+    "name": "김도헌 (초등교사)",
+    "url": "https://github.com/evankim200-boop"
+  },
+  "homepage": "https://github.com/evankim200-boop/teacher-work-assistant",
+  "repository": "https://github.com/evankim200-boop/teacher-work-assistant",
+  "license": "MIT",
+  "keywords": [
+    "teacher",
+    "school",
+    "korean",
+    "education",
+    "교사",
+    "생활기록부",
+    "기재요령",
+    "근거기반",
+    "업무지시서"
+  ]
+}

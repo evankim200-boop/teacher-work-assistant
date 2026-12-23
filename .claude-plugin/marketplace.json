@@ -1,0 +1,13 @@
+{
+  "name": "teacher-work-assistant",
+  "owner": {
+    "name": "김도헌 (초등교사)"
+  },
+  "plugins": [
+    {
+      "name": "teacher-work-assistant",
+      "source": "./",
+      "description": "교사 업무를 업무지시서·인수인계서로 만드는 플러그인 (개인정보·학교 시스템 데이터 미사용)"
+    }
+  ]
+}
